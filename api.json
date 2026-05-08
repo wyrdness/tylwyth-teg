@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/tylwyth-teg",
     "maintainers": [
       {
@@ -16,72 +16,171 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "tylwyth-teg",
-    "name": "",
-    "aliases": [],
+    "name": "Tylwyth Teg",
+    "aliases": [
+      { "name": "Y Tylwyth Teg", "language": "Welsh", "meaning": "the Fair Family" },
+      { "name": "Bendith y Mamau", "language": "Welsh", "meaning": "Blessing of the Mothers", "region": "Glamorgan and South Wales" },
+      { "name": "Gwyllion", "language": "Welsh", "meaning": "wild ones / mountain hags" },
+      { "name": "Ellyllon", "language": "Welsh", "meaning": "elves / sprites" },
+      { "name": "Coblynau", "language": "Welsh", "meaning": "mine fairies" },
+      { "name": "Bwbachod", "language": "Welsh", "meaning": "household fairies, akin to brownies" },
+      { "name": "Gwragedd Annwn", "language": "Welsh", "meaning": "Wives of the Otherworld; lake fairies" },
+      { "name": "Plant Annwn", "language": "Welsh", "meaning": "Children of Annwn" }
+    ],
     "category": "FAE_FOLKLORE",
-    "subcategory": "Unknown",
+    "subcategory": "Welsh fairy folk",
     "tags": [
-      "folklore",
-      "mythology"
+      "fairy",
+      "fae",
+      "welsh",
+      "celtic",
+      "uk",
+      "wales",
+      "british-isles",
+      "changeling",
+      "iron-aversion",
+      "lake-fairies"
     ],
     "status": "documented",
     "description": {
-      "summary": "No description available.",
-      "full": ""
+      "summary": "The Tylwyth Teg ('Fair Family') are the principal fairy folk of Welsh folklore, parallel to the Aos Sí of Ireland and the fairies of English and Continental tradition.",
+      "full": "Y Tylwyth Teg are the most widely known fairies of Welsh folklore, encompassing a varied family of supernatural beings recorded in Welsh oral and literary tradition since at least the 12th century. The category includes household, lake, mountain, and mine fairies, and overlaps with Bendith y Mamau ('Blessing of the Mothers'), Gwyllion, and Ellyllon. They are typically described as fair-haired and beautiful, dwelling in fairy hills, lakes (notably Llyn y Fan Fach), or under green mounds, and entering human society to dance in fairy rings, leave gifts at houses where milk has been set out for them, or — more darkly — to abduct human children, leaving changelings in their place. Iron, salt, and the Christian cross are traditional protections. The term tylwyth teg is first attested in a 14th-century poem attributed to Dafydd ap Gwilym, and references to Welsh fairy folk go back at least to Giraldus Cambrensis (c. 1146–1223). The 19th-century folklorist Wirt Sikes systematized later accounts in his British Goblins (1880), and 20th-century work by John Rhŷs (Celtic Folklore, 1901) remains a standard reference."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Middle Welsh phrase tylwyth teg, literally 'fair tribe' or 'fair family'. 'Tylwyth' means tribe, family, household; 'teg' means fair, beautiful.",
+      "meaning": "'The Fair Family' or 'the Fair Folk' — euphemistic; like the Irish term Aos Sí, the name avoids invoking the fairies directly.",
+      "first_use": "First attested in a 14th-century Welsh poem attributed to Dafydd ap Gwilym; possibly earlier in oral tradition."
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "FAE_FOLKLORE",
-      "type": "Unknown",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Fairy folk",
+      "subtype": "Celtic / Brythonic",
+      "variant": "Welsh"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "aos-si", "name": "Aos Sí", "relationship": "counterpart", "description": "Irish fairy folk, the closest cousin tradition to Tylwyth Teg" },
+      { "id": "sidhe", "name": "Sidhe", "relationship": "counterpart", "description": "Irish fairy folk of the hollow hills" },
+      { "id": "seelie-court", "name": "Seelie Court", "relationship": "similar", "description": "Scottish 'blessed' fairy court" },
+      { "id": "korrigan", "name": "Korrigan", "relationship": "similar", "description": "Breton fairy women associated with springs and dolmens" },
+      { "id": "changeling", "name": "Changeling", "relationship": "related", "description": "Belief that fairies substitute their own offspring for human babies; common to Tylwyth Teg lore" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "height": { "min": 0.3, "max": 1.5, "unit": "meters", "confidence": "low" },
+      "coloration": ["fair / golden hair", "pale skin", "blue or green eyes", "white or green clothing"],
+      "features": [
+        { "feature": "Fair hair and beauty", "description": "Typically described as fair-haired, slender, and surpassingly beautiful — hence the name 'Tylwyth Teg'", "frequency": "common" },
+        { "feature": "Small to human-sized stature", "description": "Range from a few inches tall (Ellyllon) to fully human-sized (Gwragedd Annwn, fairy brides)", "frequency": "common" },
+        { "feature": "Aversion to iron", "description": "Iron repels the Tylwyth Teg; a poker placed across a cradle was said to protect a child from being taken", "frequency": "always" },
+        { "feature": "Glamour", "description": "Capable of casting illusions over their dwellings and food; gold or food received from them often turns to leaves or stones", "frequency": "common" },
+        { "feature": "Distorted time", "description": "Mortals who visit fairy realms often discover years have passed when they return", "frequency": "common" }
+      ],
+      "morphology": "Anthropomorphic; typically human-shaped though sometimes diminutive. Subgroups specialize: Coblynau are mine spirits, Ellyllon small elves, Bwbachod brownie-like household fairies, Gwragedd Annwn lake-dwelling fairy women."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Glamour and illusion", "description": "Conceal their realms and disguise objects (gold turning to leaves)", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Abduction / changeling exchange", "description": "Steal unbaptized infants and beautiful children, leaving sickly changelings in their place", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Mortal-fairy marriage", "description": "Tylwyth Teg women may marry mortal men (notably the Lady of Llyn y Fan Fach), under taboos that, if broken, send them back to the fairy world", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Gift-giving and reward of kindness", "description": "Reward households that leave milk for them, and punish those who do not", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Time distortion", "description": "Visitors to fairy revels return to find years or decades have passed in the human world", "frequency": "common", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "nocturnal",
+      "disposition": "variable",
+      "social_structure": "family_group",
+      "habitat_preference": [
+        "fairy hills (tomenni)",
+        "underground halls",
+        "Welsh mountain lakes (notably Llyn y Fan Fach)",
+        "fairy rings",
+        "rural farmsteads",
+        "old mines (Coblynau)"
+      ],
+      "diet": "Folkloric: dance and feast at fairy revels; fairy food given to mortals carries danger.",
+      "patterns": [
+        "Hold processions ('fairy rades') and dances in rings of mushrooms or worn grass",
+        "Reward neat households and punish slovenly ones",
+        "Carry off attractive children and leave changelings",
+        "Marry mortals under taboos which, if broken, return the fairy bride to her realm"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Tylwyth Teg traditions are found across Wales, with regional variations in name and emphasis. They are part of the broader Brythonic Celtic fairy tradition shared with Cornwall and Brittany.",
+      "continents": ["Europe"],
+      "countries": ["United Kingdom"],
+      "regions": [
+        "Wales",
+        "Snowdonia / Eryri",
+        "South Wales",
+        "Glamorgan",
+        "Carmarthenshire",
+        "Pembrokeshire",
+        "Welsh Marches"
+      ]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Llyn y Fan Fach",
+        "location": {
+          "description": "Glacial lake at the foot of the Black Mountain (Y Mynydd Du), Carmarthenshire",
+          "country": "United Kingdom",
+          "region": "Wales (Carmarthenshire)",
+          "coordinates": { "latitude": 51.8836, "longitude": -3.7372 }
+        },
+        "peak_period": "Medieval to 19th century",
+        "notes": "Setting of the famous Lady of Llyn y Fan Fach legend, in which a Tylwyth Teg woman marries a mortal farmer; she returns to the lake when he strikes her three causeless blows. Her sons are said to have founded the medieval Physicians of Myddfai."
+      },
+      {
+        "name": "Snowdonia (Eryri)",
+        "location": {
+          "description": "Mountainous region of north-west Wales",
+          "country": "United Kingdom",
+          "region": "Wales"
+        },
+        "peak_period": "Medieval to 19th century",
+        "notes": "Rich in fairy-rade and changeling tales; site of many tylwyth teg encounters in Wirt Sikes and John Rhŷs."
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "12th century",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Giraldus Cambrensis, Itinerarium Cambriae and Descriptio Cambriae"
+      },
+      "peak_activity_periods": [
+        { "period": "12th–14th centuries", "description": "Earliest written attestations (Giraldus Cambrensis; Dafydd ap Gwilym)" },
+        { "period": "19th century", "description": "Folklore-collection era: Wirt Sikes, John Rhŷs, and the Welsh Folk-Lore Society" }
+      ],
+      "seasonal_patterns": "Fairy revels are most often associated with Calan Mai (May Day) and Calan Gaeaf (Halloween / Samhain), the liminal points of the Celtic year."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Welsh fairy folklore is part of the wider Brythonic Celtic tradition, with parallels in Cornish and Breton lore. It interweaves pre-Christian beliefs about the Otherworld (Annwn), medieval Christian moralization, and post-Reformation rural folklore.",
+      "earliest_accounts": "Giraldus Cambrensis (Gerald of Wales) records the story of Elidyr, a 12th-century boy who claimed to have visited the fairy realm — one of the earliest detailed Welsh fairy narratives.",
+      "folklore_connections": "Closely connected to Annwn (the Welsh otherworld of the Mabinogi), to the Irish Aos Sí, and to the Continental fairy tradition."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1191", "event": "Giraldus Cambrensis records the tale of Elidyr's visit to the fairy realm in Itinerarium Cambriae", "significance": "Among the earliest written Welsh fairy narratives", "source": "Giraldus Cambrensis, Itinerarium Cambriae (c. 1191)" },
+      { "date": "14th century", "event": "Term 'tylwyth teg' first attested in a poem attributed to Dafydd ap Gwilym", "significance": "First attestation of the Welsh name", "source": "Dafydd ap Gwilym corpus" },
+      { "date": "1880", "event": "Wirt Sikes publishes British Goblins, systematizing Welsh fairy lore including the Tylwyth Teg's five-fold classification", "significance": "Standard 19th-century synthesis", "source": "Sikes, W. (1880)" },
+      { "date": "1901", "event": "Sir John Rhŷs publishes Celtic Folklore: Welsh and Manx, a major scholarly study of Tylwyth Teg traditions", "significance": "Foundational academic treatment", "source": "Rhŷs, J. (1901)" }
+    ],
+    "modern_era": "Modern Welsh culture continues to invoke the Tylwyth Teg in literature, children's stories, and tourism around sites such as Llyn y Fan Fach. Academic interest is sustained through Welsh-language folklore studies and Celtic studies departments."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -89,38 +188,180 @@
       "disputed": 0,
       "debunked": 0
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "tylwyth-teg-elidyr",
+        "name": "Elidyr's visit to the fairy realm",
+        "date": { "value": "1191-01-01", "precision": "approximate" },
+        "location": {
+          "description": "South Wales (St David's diocese, recorded by Giraldus Cambrensis)",
+          "country": "United Kingdom",
+          "region": "Wales"
+        },
+        "witnesses": { "count": 1, "types": ["Cleric (Elidyr, as adult priest recounting his boyhood experience)"], "credibility_factors": ["Recorded by Giraldus Cambrensis from Elidyr's own account"] },
+        "description": "Giraldus Cambrensis records that as a boy fleeing his schoolmaster, Elidyr was led by two small men into a beautiful underground country whose inhabitants spoke a language related to Greek. He visited often and once tried to take a golden ball from the realm; on his theft being discovered, the path to the fairy world was lost to him forever.",
+        "credibility": { "rating": "low", "factors": ["Single-witness retrospective account", "Embedded in medieval moral narrative"], "notes": "A canonical early Welsh fairy story; treated by historians as folklore rather than verifiable encounter." },
+        "sources": ["Giraldus Cambrensis, Itinerarium Cambriae (c. 1191)"],
+        "featured": true
+      },
+      {
+        "id": "tylwyth-teg-llyn-y-fan-fach",
+        "name": "The Lady of Llyn y Fan Fach",
+        "date": { "value": "1200-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Llyn y Fan Fach, foot of the Black Mountain (Y Mynydd Du)",
+          "country": "United Kingdom",
+          "region": "Wales (Carmarthenshire)",
+          "coordinates": { "latitude": 51.8836, "longitude": -3.7372, "precision": "approximate" }
+        },
+        "witnesses": { "count": 1, "types": ["Local farmer (legendary)"], "credibility_factors": ["Embedded in Welsh oral tradition for centuries"] },
+        "description": "A young farmer of Blaensawdde meets a Tylwyth Teg maiden rising from the lake. She agrees to marry him under the condition that she will leave him if he ever strikes her three causeless blows. After three accidental blows over many years, she returns to the lake with her dowry of livestock. Their three sons become the legendary Physicians of Myddfai, traditional founders of a medieval Welsh medical lineage.",
+        "credibility": { "rating": "low", "factors": ["Folklore narrative", "Connected to historically attested medical lineage of Myddfai"], "notes": "One of the most beloved Welsh fairy narratives; widely recorded in 19th-century folklore collections." },
+        "sources": ["Sikes, W. (1880), British Goblins", "Rhŷs, J. (1901), Celtic Folklore"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "tylwyth-teg-evidence-folkcorpus",
+        "type": "folklore corpus",
+        "name": "Welsh fairy-folklore corpus",
+        "description": "A large body of collected tales, place-names, and customs documenting Tylwyth Teg traditions across Wales from the 12th century to the 20th.",
+        "status": "unverified",
+        "analysis": "Treated by folklorists as cultural evidence of belief rather than empirical evidence of fairies.",
+        "source": "Giraldus Cambrensis (c. 1191); Sikes (1880); Rhŷs (1901)"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
+    "paranormal": [
+      {
+        "name": "Genuine fairy folk / parallel beings",
+        "description": "Within traditional and modern fairy-faith framings, the Tylwyth Teg are real Otherworld beings inhabiting Annwn or a parallel realm.",
+        "proponents": ["Welsh fairy-faith tradition", "W. Y. Evans-Wentz (The Fairy-Faith in Celtic Countries, 1911)"],
+        "evidence_cited": ["Persistent and geographically widespread tradition", "Reported personal experiences"]
+      }
+    ],
     "scientific": [],
-    "skeptical": []
+    "skeptical": [
+      {
+        "name": "Memory of pre-Christian deities and ancestors",
+        "description": "Folklorists such as John Rhŷs interpret the Tylwyth Teg as a folk memory of pre-Christian deities, ancestral spirits, or earlier (Iberian/Pictish) populations marginalized into hill country.",
+        "proponents": ["John Rhŷs", "Wirt Sikes"],
+        "evidence_cited": ["Annwn parallels in the Mabinogi", "Place-names and grave-mound associations"]
+      },
+      {
+        "name": "Social-explanatory function",
+        "description": "Changeling and abduction lore historically explained infant mortality, developmental disability, and disappearance, while household fairy beliefs reinforced norms of domestic order and hospitality.",
+        "proponents": ["Modern folklorists (e.g. Juliette Wood)"],
+        "evidence_cited": ["Patterns of changeling stories around medical conditions", "Strong moralizing structure of household-fairy tales"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Welsh fairy folklore (Brythonic Celtic)",
+        "Calan Mai and Calan Gaeaf observances",
+        "Fairy-ring lore"
+      ],
+      "stories": [
+        "Elidyr's visit to the fairy realm (Giraldus Cambrensis)",
+        "The Lady of Llyn y Fan Fach and the Physicians of Myddfai",
+        "The midwife to the fairies (a recurring Welsh tale-type)",
+        "Changeling exchanges and tests"
+      ],
+      "beliefs": "Belief that the Tylwyth Teg are powerful, easily offended, fond of cleanliness and reciprocity, and best referred to with respectful or euphemistic names."
+    },
+    "indigenous": {
+      "cultures": ["Welsh", "Brythonic Celtic"],
+      "significance": "Tylwyth Teg are a defining feature of Welsh cultural heritage, woven into language, landscape, and place-names.",
+      "sensitivity_note": "Welsh-language sources should be foregrounded; English popularizations sometimes flatten the regional and linguistic distinctions among different categories of the Tylwyth Teg."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
+      "literature": [
+        "Sikes, W. (1880), British Goblins: Welsh Folk-Lore, Fairy Mythology, Legends, and Traditions",
+        "Rhŷs, J. (1901), Celtic Folklore: Welsh and Manx",
+        "Evans-Wentz, W. Y. (1911), The Fairy-Faith in Celtic Countries",
+        "Owen, E. (1887), Welsh Folk-Lore",
+        "Various retellings in Welsh-language children's literature"
+      ],
+      "film_tv": [
+        "Y Mabinogi / Otherworld (2003) — Welsh-language animated retelling featuring Annwn",
+        "Numerous Welsh-language and BBC Wales documentary treatments"
+      ],
       "games": [],
-      "other": []
+      "music": [],
+      "other": [
+        "Tourism and signage at Llyn y Fan Fach and other fairy sites in Wales"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "researchers": [
+      { "name": "Wirt Sikes", "affiliation": "U.S. Consul to Cardiff; folklorist", "contribution": "British Goblins (1880) — major 19th-century English-language synthesis of Welsh fairy folklore", "period": "1870s–1880s" },
+      { "name": "Sir John Rhŷs", "affiliation": "Jesus College, Oxford (Celtic studies)", "contribution": "Celtic Folklore: Welsh and Manx (1901) — foundational scholarly study of Tylwyth Teg traditions", "period": "1880s–1910s" },
+      { "name": "W. Y. Evans-Wentz", "affiliation": "Independent / Oxford", "contribution": "The Fairy-Faith in Celtic Countries (1911) — comparative survey including Welsh material", "period": "1900s–1910s" },
+      { "name": "Juliette Wood", "affiliation": "Cardiff University (Welsh folklore)", "contribution": "Modern academic treatments of Welsh fairy traditions", "period": "1990s–present" }
+    ],
+    "organizations": [
+      { "name": "National Library of Wales", "url": "https://www.library.wales", "focus": "Welsh-language folklore archives and manuscript collections" },
+      { "name": "Folklore Society", "url": "https://folklore-society.com", "focus": "British folklore scholarship including Welsh fairy traditions" }
+    ],
+    "ongoing_studies": "Active study within Welsh-language folklore studies, Celtic studies departments, and museum/heritage interpretation of fairy sites."
   },
-  "sources": []
+
+  "sources": [
+    {
+      "id": "wiki-tylwyth-teg",
+      "type": "website",
+      "title": "Tylwyth Teg",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tylwyth_Teg",
+      "accessed": "2026-05-07"
+    },
+    {
+      "id": "sikes-1880",
+      "type": "book",
+      "title": "British Goblins: Welsh Folk-Lore, Fairy Mythology, Legends, and Traditions",
+      "authors": ["Wirt Sikes"],
+      "publication": "Sampson Low, Marston, Searle, & Rivington",
+      "date": "1880"
+    },
+    {
+      "id": "rhys-1901",
+      "type": "book",
+      "title": "Celtic Folklore: Welsh and Manx",
+      "authors": ["John Rhŷs"],
+      "publication": "Clarendon Press",
+      "date": "1901"
+    },
+    {
+      "id": "evans-wentz-1911",
+      "type": "book",
+      "title": "The Fairy-Faith in Celtic Countries",
+      "authors": ["W. Y. Evans-Wentz"],
+      "publication": "Henry Frowde / Oxford University Press",
+      "date": "1911"
+    },
+    {
+      "id": "giraldus-cambrensis",
+      "type": "book",
+      "title": "Itinerarium Cambriae and Descriptio Cambriae",
+      "authors": ["Giraldus Cambrensis (Gerald of Wales)"],
+      "date": "c. 1191"
+    }
+  ]
 }
